@@ -1,0 +1,13 @@
+{
+  "name": "agentgateway",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+      "server": "node openapi/server.js",
+      "gateway:openapi": "agentgateway -f openapi/config.yaml",
+      "gateway:mcp": "agentgateway -f mcp/config.yaml"
+  },
+  "author": "",
+  "license": "ISC"
+}
